@@ -1,0 +1,43 @@
+<svg width="900" height="360" viewBox="0 0 900 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", "Noto Sans Mono CJK SC", monospace; letter-spacing: 0; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC", sans-serif; letter-spacing: 0; }
+  </style>
+
+  <defs>
+    <filter id="pencil" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.5" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="360" fill="#FFFFFF"/>
+
+  <g fill="#181818" font-size="28" text-anchor="middle" class="mono">
+    <text x="450" y="78">┌───────────────────┐</text>
+    <text x="450" y="116">│ 先搞点垃圾出来吧 │</text>
+    <text x="450" y="154">└─────────┬─────────┘</text>
+  </g>
+
+  <g filter="url(#pencil)" fill="none" stroke="#454545" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M431 199C427 188 430 177 438 170L441 158L451 166C455 165 459 165 463 167L472 159L471 174C478 182 478 194 472 201C465 210 440 211 432 202"/>
+    <path d="M440 208C434 219 433 240 441 253C448 263 461 263 468 253C474 241 469 218 461 208"/>
+    <path d="M444 227C443 239 444 250 448 258M460 227C461 239 460 250 456 258M441 258C446 260 459 260 464 257"/>
+
+    <g>
+      <path d="M443 187H447M458 187H462" stroke-width="3"/>
+      <animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;0.46;0.5;0.54;1" dur="5s" repeatCount="indefinite"/>
+    </g>
+    <path d="M450 194L452 196L454 194M452 196V199M449 201C451 203 453 203 456 201" stroke-width="1.8"/>
+    <path d="M428 191L441 194M427 198L441 198M476 191L463 194M477 198L463 198" stroke-width="1.6"/>
+
+    <g>
+      <path d="M466 250C483 263 499 254 497 241C496 233 489 230 484 234C480 237 482 242 487 242"/>
+      <animateTransform attributeName="transform" type="rotate" values="-3 466 250;5 466 250;-3 466 250" keyTimes="0;0.5;1" dur="3.6s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <text x="450" y="320" fill="#777777" font-size="21" text-anchor="middle" class="sans">
+    全平台账号：<tspan fill="#181818" font-weight="650">躺在废墟里</tspan>
+  </text>
+</svg>
