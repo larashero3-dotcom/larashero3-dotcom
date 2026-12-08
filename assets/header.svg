@@ -38,6 +38,6 @@
   </g>
 
   <text x="450" y="320" fill="#777777" font-size="21" text-anchor="middle" class="sans">
-    在小红书找到我：<tspan fill="#181818" font-weight="650">躺在废墟里</tspan>
+    <tspan fill="#181818" font-weight="650">躺在废墟里</tspan>
   </text>
 </svg>
